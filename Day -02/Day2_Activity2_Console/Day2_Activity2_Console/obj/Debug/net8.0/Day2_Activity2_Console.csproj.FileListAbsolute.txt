@@ -1,0 +1,14 @@
+Z:\c#\Day -02\Day2_Activity2_Console\Day2_Activity2_Console\bin\Debug\net8.0\Day2_Activity2_Console.exe
+Z:\c#\Day -02\Day2_Activity2_Console\Day2_Activity2_Console\bin\Debug\net8.0\Day2_Activity2_Console.deps.json
+Z:\c#\Day -02\Day2_Activity2_Console\Day2_Activity2_Console\bin\Debug\net8.0\Day2_Activity2_Console.runtimeconfig.json
+Z:\c#\Day -02\Day2_Activity2_Console\Day2_Activity2_Console\bin\Debug\net8.0\Day2_Activity2_Console.dll
+Z:\c#\Day -02\Day2_Activity2_Console\Day2_Activity2_Console\bin\Debug\net8.0\Day2_Activity2_Console.pdb
+Z:\c#\Day -02\Day2_Activity2_Console\Day2_Activity2_Console\obj\Debug\net8.0\Day2_Activity2_Console.GeneratedMSBuildEditorConfig.editorconfig
+Z:\c#\Day -02\Day2_Activity2_Console\Day2_Activity2_Console\obj\Debug\net8.0\Day2_Activity2_Console.AssemblyInfoInputs.cache
+Z:\c#\Day -02\Day2_Activity2_Console\Day2_Activity2_Console\obj\Debug\net8.0\Day2_Activity2_Console.AssemblyInfo.cs
+Z:\c#\Day -02\Day2_Activity2_Console\Day2_Activity2_Console\obj\Debug\net8.0\Day2_Activity2_Console.csproj.CoreCompileInputs.cache
+Z:\c#\Day -02\Day2_Activity2_Console\Day2_Activity2_Console\obj\Debug\net8.0\Day2_Activity2_Console.dll
+Z:\c#\Day -02\Day2_Activity2_Console\Day2_Activity2_Console\obj\Debug\net8.0\refint\Day2_Activity2_Console.dll
+Z:\c#\Day -02\Day2_Activity2_Console\Day2_Activity2_Console\obj\Debug\net8.0\Day2_Activity2_Console.pdb
+Z:\c#\Day -02\Day2_Activity2_Console\Day2_Activity2_Console\obj\Debug\net8.0\Day2_Activity2_Console.genruntimeconfig.cache
+Z:\c#\Day -02\Day2_Activity2_Console\Day2_Activity2_Console\obj\Debug\net8.0\ref\Day2_Activity2_Console.dll

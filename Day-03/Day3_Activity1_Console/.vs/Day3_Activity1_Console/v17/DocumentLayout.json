@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\c#\\Day-03\\Day3_Activity1_Console\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CF959466-4595-4A96-BF21-75AAC5063199}|Day3_Activity1_Console\\Day3_Activity1_Console.csproj|z:\\c#\\day-03\\day3_activity1_console\\day3_activity1_console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF959466-4595-4A96-BF21-75AAC5063199}|Day3_Activity1_Console\\Day3_Activity1_Console.csproj|solutionrelative:day3_activity1_console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "Z:\\c#\\Day-03\\Day3_Activity1_Console\\Day3_Activity1_Console\\Program.cs",
+              "RelativeDocumentMoniker": "Day3_Activity1_Console\\Program.cs",
+              "ToolTip": "Z:\\c#\\Day-03\\Day3_Activity1_Console\\Day3_Activity1_Console\\Program.cs",
+              "RelativeToolTip": "Day3_Activity1_Console\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T10:08:31.711Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

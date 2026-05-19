@@ -1,0 +1,14 @@
+Z:\c#\Day -02\day_2 ACTIVITY\day_2 ACTIVITY\bin\Debug\net8.0\day_2 ACTIVITY.exe
+Z:\c#\Day -02\day_2 ACTIVITY\day_2 ACTIVITY\bin\Debug\net8.0\day_2 ACTIVITY.deps.json
+Z:\c#\Day -02\day_2 ACTIVITY\day_2 ACTIVITY\bin\Debug\net8.0\day_2 ACTIVITY.runtimeconfig.json
+Z:\c#\Day -02\day_2 ACTIVITY\day_2 ACTIVITY\bin\Debug\net8.0\day_2 ACTIVITY.dll
+Z:\c#\Day -02\day_2 ACTIVITY\day_2 ACTIVITY\bin\Debug\net8.0\day_2 ACTIVITY.pdb
+Z:\c#\Day -02\day_2 ACTIVITY\day_2 ACTIVITY\obj\Debug\net8.0\day_2 ACTIVITY.GeneratedMSBuildEditorConfig.editorconfig
+Z:\c#\Day -02\day_2 ACTIVITY\day_2 ACTIVITY\obj\Debug\net8.0\day_2 ACTIVITY.AssemblyInfoInputs.cache
+Z:\c#\Day -02\day_2 ACTIVITY\day_2 ACTIVITY\obj\Debug\net8.0\day_2 ACTIVITY.AssemblyInfo.cs
+Z:\c#\Day -02\day_2 ACTIVITY\day_2 ACTIVITY\obj\Debug\net8.0\day_2 ACTIVITY.csproj.CoreCompileInputs.cache
+Z:\c#\Day -02\day_2 ACTIVITY\day_2 ACTIVITY\obj\Debug\net8.0\day_2 ACTIVITY.dll
+Z:\c#\Day -02\day_2 ACTIVITY\day_2 ACTIVITY\obj\Debug\net8.0\refint\day_2 ACTIVITY.dll
+Z:\c#\Day -02\day_2 ACTIVITY\day_2 ACTIVITY\obj\Debug\net8.0\day_2 ACTIVITY.pdb
+Z:\c#\Day -02\day_2 ACTIVITY\day_2 ACTIVITY\obj\Debug\net8.0\day_2 ACTIVITY.genruntimeconfig.cache
+Z:\c#\Day -02\day_2 ACTIVITY\day_2 ACTIVITY\obj\Debug\net8.0\ref\day_2 ACTIVITY.dll
